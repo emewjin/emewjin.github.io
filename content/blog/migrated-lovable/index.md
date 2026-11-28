@@ -1,8 +1,8 @@
 ---
 title: (번역) lovable.dev를 Next.js에서 마이그레이션해 또 하나의 Lovable 앱으로 만든 방법
 description:
-date: 2026-11-18
-lastUpdated: 2026-11-18
+date: 2026-11-28
+lastUpdated: 2026-11-28
 tags: [번역]
 ---
 
